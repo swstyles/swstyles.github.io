@@ -737,11 +737,19 @@ h3 {
   font-size: 0.95rem;
 }
 
+.botcheck {
+  display: none;
+}
+
 .form-status {
   min-height: 1.4rem;
   margin: 0.8rem 0 0;
   color: var(--restore);
   font-weight: 500;
+}
+
+.form-status.is-error {
+  color: var(--safelight);
 }
 
 .site-footer {

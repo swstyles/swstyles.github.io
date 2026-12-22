@@ -6,7 +6,7 @@ Base URL: https://swstyles.com/
 
 This is a one-page site. The facts below match the public page. Pricing starts at $10 per photo, depending on difficulty. The price can go up depending on how many faces need fixing. Large, high-resolution files of 10 MB or more need more detailed work, so that can be taken into consideration. The exact price and the timing are confirmed with the client before work starts. The client reviews the result before paying. The sample photos on the page are fictional illustrations, not client results.
 
-Orders go to swstyles@gmail.com. Direct payment comes first: PayPal is the main option, and Venmo and Cash App are also available. Fiverr is a secondary way to order.
+Orders go through the form on the site. Direct payment comes first: PayPal is the main option, and Venmo and Cash App are also available. Fiverr is a secondary way to order.
 
 The page shows one public 5-star Fiverr review from gabybrooks: “I need a picture for my mom and he was able to make it in an hour.”
 
@@ -18,7 +18,7 @@ The page shows one public 5-star Fiverr review from gabybrooks: “I need a pict
 - [How a job goes](https://swstyles.com/#how): Send the photos, confirm the job, do the work, review and approve, then pay.
 - [Questions](https://swstyles.com/#faq): Answers about the work, what to send, price and timing, payment, and how to order. The price answer is: Pricing starts at $10 per photo, depending on difficulty. The price can go up depending on how many faces need fixing. Large, high-resolution files of 10 MB or more need more detailed work, so that can be taken into consideration. I confirm the exact price with you before I start. I also confirm the timing with you before I start. The timing depends on the photos and the job, so I do not list a standard turnaround here. You pay after you approve the result.
 - [Payment](https://swstyles.com/#pay): Pricing starts at $10 per photo, depending on difficulty. The exact price is confirmed before work starts, and payment comes after the client approves the result.
-- [Order](https://swstyles.com/#order): The order form opens an email to swstyles@gmail.com. The photos still need to be attached in that email.
+- [Order](https://swstyles.com/#order): The order form sends the request from the site. SWStyles replies to the email address the visitor enters.
 
 ## Optional
 

@@ -262,46 +262,76 @@
   }
 
   if (form) {
+    var submitButton = form.querySelector('button[type="submit"]');
+
+    function setStatus(message, isError) {
+      if (!status) return;
+      status.textContent = message;
+      status.classList.toggle("is-error", Boolean(isError));
+    }
+
     form.addEventListener("submit", function (event) {
       event.preventDefault();
 
-      var name = form.name.value.trim();
-      var email = form.email.value.trim();
-      var job = form.job.value.trim();
-      var needs = form.needs.value.trim();
+      var name = form.elements.namedItem("name").value.trim();
+      var email = form.elements.namedItem("email").value.trim();
+      var job = form.elements.namedItem("job").value.trim();
+      var needs = form.elements.namedItem("needs").value.trim();
 
       if (!name || !email || !job || !needs) {
-        if (status) status.textContent = "Please fill in your name, email, the kind of job, and what you need.";
+        setStatus("Please fill in your name, email, the kind of job, and what you need.", true);
         return;
       }
 
-      var attachLines = [
-        "Please attach the photos for this job:",
-        "- For a fix: the original photo and the AI-edited photo",
-        "- For a composite: the source photos of the people, plus any scene reference",
-        "- For other Photoshop work: the photos that need editing"
-      ];
-
-      var subject = "Photo order from " + name;
-      var body = [
-        "Name: " + name,
-        "Email: " + email,
-        "Kind of job: " + job,
-        "",
-        "What I need:",
-        needs,
-        ""
-      ].concat(attachLines).join("\n");
-
-      var mailto = "mailto:swstyles@gmail.com"
-        + "?subject=" + encodeURIComponent(subject)
-        + "&body=" + encodeURIComponent(body);
-
-      if (status) {
-        status.textContent = "Your email app should open with the order filled in. Attach the photos for this job before you send.";
+      var botcheck = form.elements.namedItem("botcheck");
+      if (botcheck && botcheck.checked) {
+        setStatus("The request could not be sent. Please try again.", true);
+        return;
       }
 
-      window.location.href = mailto;
+      var payload = {
+        access_key: form.elements.namedItem("access_key").value,
+        subject: form.elements.namedItem("subject").value,
+        from_name: form.elements.namedItem("from_name").value,
+        name: name,
+        email: email,
+        job: job,
+        needs: needs,
+        botcheck: false
+      };
+
+      setStatus("Sending your request…", false);
+      if (submitButton) submitButton.disabled = true;
+
+      fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json"
+        },
+        body: JSON.stringify(payload)
+      })
+        .then(function (response) {
+          return response.json().then(function (data) {
+            return { ok: response.ok, data: data };
+          });
+        })
+        .then(function (result) {
+          var data = result.data || {};
+          var apiMessage = data.message || (data.body && data.body.message) || "";
+          if (result.ok && data.success) {
+            setStatus("Your request was sent. SWStyles will reply to the email address you entered.", false);
+            form.reset();
+            return;
+          }
+          setStatus(apiMessage || "The request could not be sent. Please try again.", true);
+        })
+        .catch(function () {
+          setStatus("The request could not be sent. Please try again.", true);
+        })
+        .then(function () {
+          if (submitButton) submitButton.disabled = false;
+        });
     });
   }
 })();

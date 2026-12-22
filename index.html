@@ -40,7 +40,6 @@
         "name": "Daniel Magallanes",
         "jobTitle": "Professional photographer and Photoshop expert",
         "description": "Daniel Magallanes is a professional photographer and Photoshop expert with 25+ years of experience. He fixes broken AI images and makes AI composites where the subjects’ faces stay unchanged.",
-        "email": "swstyles@gmail.com",
         "image": "https://swstyles.com/images/daniel-magallanes.jpg",
         "url": "https://swstyles.com/",
         "sameAs": [
@@ -53,7 +52,6 @@
         "@id": "https://swstyles.com/#service",
         "name": "SWStyles",
         "url": "https://swstyles.com/",
-        "email": "swstyles@gmail.com",
         "image": "https://swstyles.com/images/share.jpg",
         "description": "SWStyles fixes broken AI images, including photos where ChatGPT or another AI editor changed people’s faces, and creates AI composites where the subjects’ faces stay unchanged.",
         "founder": { "@id": "https://swstyles.com/#daniel" },
@@ -209,7 +207,7 @@
             "name": "How do I place an order?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Use the form on this page, or write to swstyles@gmail.com. The form opens an email with your note filled in. Attach the photos in that email before you send it."
+              "text": "Use the form on this page. It sends your request straight from the site, and SWStyles replies to the email address you enter."
             }
           }
         ]
@@ -614,7 +612,7 @@
       <div class="wrap">
         <p class="section-index">Questions</p>
         <h2 id="faq-title">Before you send the photos</h2>
-        <p class="section-lead">These are the questions that usually come up before a job starts. If yours is not here, ask it in the order email.</p>
+        <p class="section-lead">These are the questions that usually come up before a job starts. If yours is not here, ask it in the request form.</p>
         <div class="faq-list">
           <details>
             <summary>What kind of work do you take?</summary>
@@ -654,7 +652,7 @@
           </details>
           <details>
             <summary>How do I place an order?</summary>
-            <p>Use the form on this page, or write to <a href="mailto:swstyles@gmail.com">swstyles@gmail.com</a>. The form opens an email with your note filled in. Attach the photos in that email before you send it.</p>
+            <p>Use the form on this page. It sends your request straight from the site, and SWStyles replies to the email address you enter.</p>
           </details>
         </div>
       </div>
@@ -741,18 +739,21 @@
       <div class="wrap order-grid">
         <div>
           <p class="section-index">Orders</p>
-          <h2 id="order-title">Send the photos</h2>
-          <p class="section-lead">Use the form to start an email to SWStyles. The form cannot attach files by itself, so add the photos in that email before you send it.</p>
+          <h2 id="order-title">Send a request</h2>
+          <p class="section-lead">Fill in the form and it is sent straight from this page. SWStyles will reply to the email address you enter.</p>
           <ul class="order-notes">
-            <li>For a fix, attach the original photo and the AI-edited version.</li>
-            <li>For a composite, attach the source photos of the people, plus any reference photo of the scene.</li>
+            <li>For a fix, you will need the original photo and the AI-edited version.</li>
+            <li>For a composite, you will need the source photos of the people, plus any reference photo of the scene.</li>
             <li>If you do not have a scene reference, describe the scene in the note.</li>
             <li>Say whose faces must stay the same, or which faces need to be put back.</li>
-            <li>Orders go to <a href="mailto:swstyles@gmail.com">swstyles@gmail.com</a>.</li>
           </ul>
         </div>
 
-        <form class="order-form" id="order-form" action="mailto:swstyles@gmail.com" method="post" enctype="text/plain">
+        <form class="order-form" id="order-form" action="https://api.web3forms.com/submit" method="post">
+          <input type="hidden" name="access_key" value="bac07063-b20c-40ec-9454-a3fea55925af">
+          <input type="hidden" name="subject" value="Photo request from the SWStyles website">
+          <input type="hidden" name="from_name" value="SWStyles">
+          <input type="checkbox" name="botcheck" class="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
           <div class="field">
             <label for="name">Name</label>
             <input id="name" name="name" type="text" autocomplete="name" required>
@@ -774,11 +775,10 @@
             <label for="needs">What you need</label>
             <textarea id="needs" name="needs" rows="5" required placeholder="Example: ChatGPT changed three faces in a family photo. Please restore the original faces. Or: please make a composite of these two people in the scene I describe, and keep their faces unchanged."></textarea>
           </div>
-          <p class="attach-note">Attach the photos this job needs. For a fix, that is the original and the AI edit. For a composite, that is the source photos of the people and any scene reference. If your email app opens without them, add the files before you hit send.</p>
-          <button class="btn btn-primary" type="submit">Open email to SWStyles</button>
+          <button class="btn btn-primary" type="submit">Send request</button>
           <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
           <noscript>
-            <p class="attach-note">This form needs JavaScript to fill in the email. You can also write directly to <a href="mailto:swstyles@gmail.com">swstyles@gmail.com</a> and attach the photos for your job.</p>
+            <p class="attach-note">This form needs JavaScript to send.</p>
           </noscript>
         </form>
       </div>
@@ -788,7 +788,6 @@
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <p>SWStyles</p>
-      <p><a href="mailto:swstyles@gmail.com">swstyles@gmail.com</a></p>
       <p class="footer-small">Broken AI images fixed. Composites made with the real faces kept.</p>
     </div>
   </footer>
