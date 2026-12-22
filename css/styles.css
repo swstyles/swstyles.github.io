@@ -599,8 +599,12 @@ h3 {
   align-items: start;
 }
 
+.about-index {
+  margin: 1.6rem 0 0.75rem;
+}
+
 .portrait {
-  margin: 1.6rem 0 0;
+  margin: 0.4rem 0 0;
   background: var(--mat);
   padding: 0.7rem 0.7rem 0.9rem;
   box-shadow: var(--shadow);

@@ -1,6 +1,6 @@
-# Daniel Magallanes
+# SWStyles
 
-> Daniel Magallanes is a professional photographer and Photoshop expert with 25+ years of experience. He fixes broken AI images, especially by putting the real faces from the original photo back into images edited by ChatGPT or other AI tools. He also makes AI composites where the subjects’ faces stay unchanged. The page tagline is “I can accomplish what GPT is not getting right”.
+> SWStyles is a professional photography and Photoshop studio with 25+ years of experience. SWStyles fixes broken AI images, especially by putting the real faces from the original photo back into images edited by ChatGPT or other AI tools. SWStyles also makes AI composites where the subjects’ faces stay unchanged. The page tagline is “I can accomplish what GPT is not getting right”.
 
 Base URL: https://swstyles.com/
 
@@ -12,7 +12,7 @@ The page shows one public 5-star Fiverr review from gabybrooks: “I need a pict
 
 ## Pages
 
-- [Daniel Magallanes](https://swstyles.com/): Main page for the AI photo fixes, composites, process, questions, review, payment, and order form.
+- [SWStyles](https://swstyles.com/): Main page for the AI photo fixes, composites, process, questions, review, payment, and order form.
 - [Fixing broken AI images](https://swstyles.com/#fixes): What this fix covers and what to send: the original photo and the AI-edited version.
 - [Composites that keep the real faces](https://swstyles.com/#composites): Composite jobs and what to send: source photos of the people, plus a scene reference or a written description.
 - [How a job goes](https://swstyles.com/#how): Send the photos, confirm the job, do the work, review and approve, then pay.
@@ -22,5 +22,5 @@ The page shows one public 5-star Fiverr review from gabybrooks: “I need a pict
 
 ## Optional
 
-- [Fiverr profile](https://www.fiverr.com/swstyles): Secondary marketplace profile for SW Styles.
+- [Fiverr profile](https://www.fiverr.com/swstyles): Secondary marketplace profile for SWStyles.
 - [Fiverr gig](https://www.fiverr.com/swstyles/use-photoshop-for-photo-retouching-editing-manipulation-recovery-latest-ai): The public Fiverr gig, including the review shown on the site.
