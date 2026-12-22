@@ -1,0 +1,26 @@
+# Daniel Magallanes
+
+> Daniel Magallanes is a professional photographer and Photoshop expert with 25+ years of experience. He fixes broken AI images, especially by putting the real faces from the original photo back into images edited by ChatGPT or other AI tools. He also makes AI composites where the subjects’ faces stay unchanged. The page tagline is “I can accomplish what GPT is not getting right”.
+
+Base URL: https://danielmagallanes.com/
+
+This is a one-page site. The facts below match the public page. Pricing starts at $10 per photo, depending on difficulty. The price can go up depending on how many faces need fixing. Large, high-resolution files of 10 MB or more need more detailed work, so that can be taken into consideration. The exact price and the timing are confirmed with the client before work starts. The client reviews the result before paying. The sample photos on the page are fictional illustrations, not client results.
+
+Orders go to swstyles@gmail.com. Direct payment comes first: PayPal is the main option, and Venmo and Cash App are also available. Fiverr is a secondary way to order.
+
+The page shows one public 5-star Fiverr review from gabybrooks: “I need a picture for my mom and he was able to make it in an hour.”
+
+## Pages
+
+- [Daniel Magallanes](https://danielmagallanes.com/): Main page for the AI photo fixes, composites, process, questions, review, payment, and order form.
+- [Fixing broken AI images](https://danielmagallanes.com/#fixes): What this fix covers and what to send: the original photo and the AI-edited version.
+- [Composites that keep the real faces](https://danielmagallanes.com/#composites): Composite jobs and what to send: source photos of the people, plus a scene reference or a written description.
+- [How a job goes](https://danielmagallanes.com/#how): Send the photos, confirm the job, do the work, review and approve, then pay.
+- [Questions](https://danielmagallanes.com/#faq): Answers about the work, what to send, price and timing, payment, and how to order. The price answer is: Pricing starts at $10 per photo, depending on difficulty. The price can go up depending on how many faces need fixing. Large, high-resolution files of 10 MB or more need more detailed work, so that can be taken into consideration. I confirm the exact price with you before I start. I also confirm the timing with you before I start. The timing depends on the photos and the job, so I do not list a standard turnaround here. You pay after you approve the result.
+- [Payment](https://danielmagallanes.com/#pay): Pricing starts at $10 per photo, depending on difficulty. The exact price is confirmed before work starts, and payment comes after the client approves the result.
+- [Order](https://danielmagallanes.com/#order): The order form opens an email to swstyles@gmail.com. The photos still need to be attached in that email.
+
+## Optional
+
+- [Fiverr profile](https://www.fiverr.com/swstyles): Secondary marketplace profile for SW Styles.
+- [Fiverr gig](https://www.fiverr.com/swstyles/use-photoshop-for-photo-retouching-editing-manipulation-recovery-latest-ai): The public Fiverr gig, including the review shown on the site.

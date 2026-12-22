@@ -1,504 +1,798 @@
 <!DOCTYPE html>
-<html lang="en"> 
+<html lang="en">
 <head>
-	<title>Daniel Magallanes Web Developer</title>
-	
-	<!-- Meta -->
-	<meta charset="utf-8">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<meta name="description" content="DevCard Bootstrap 4 Template">
-	<meta name="author" content="Xiaoying Riley at 3rd Wave Media">    
-	<link rel="shortcut icon" href="favicon.ico"> 
-	
-	<!-- Google Fonts -->
-	<link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700" rel="stylesheet">
-	
-	<!-- FontAwesome JS-->
-	<script defer src="https://use.fontawesome.com/releases/v5.8.1/js/all.js" integrity="sha384-g5uSoOSBd7KkhAMlnQILrecXvzst9TdC09/VM+pjDTCM+1il8RHz5fKANTFFb+gQ" crossorigin="anonymous"></script>
-	
-	<!-- Owl Stylesheets -->
-	<link rel="stylesheet" href="assets/plugins/owlcarousel/assets/owl.carousel.min.css">
-	<link rel="stylesheet" href="assets/plugins/owlcarousel/assets/owl.theme.default.min.css">
-	
-	<!-- Theme CSS -->  
-	<link id="theme-style" rel="stylesheet" href="assets/css/theme.css">
-
-</head> 
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fix broken AI images and restore real faces | Daniel Magallanes</title>
+  <meta name="description" content="Daniel Magallanes fixes broken AI images by putting the real faces from the original photo back after ChatGPT or another AI editor changes them. He also makes AI composites that keep the subjects’ faces unchanged.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Daniel Magallanes">
+  <meta name="theme-color" content="#1c1916">
+  <link rel="canonical" href="https://danielmagallanes.com/">
+  <link rel="describedby" href="/llms.txt">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Daniel Magallanes">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Fix broken AI images and restore real faces | Daniel Magallanes">
+  <meta property="og:description" content="Daniel Magallanes fixes broken AI images by putting the real faces from the original photo back after ChatGPT or another AI editor changes them. He also makes AI composites that keep the subjects’ faces unchanged.">
+  <meta property="og:url" content="https://danielmagallanes.com/">
+  <meta property="og:image" content="https://danielmagallanes.com/images/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Daniel Magallanes. I can accomplish what GPT is not getting right. Fix broken AI images. Keep the real faces.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Fix broken AI images and restore real faces | Daniel Magallanes">
+  <meta name="twitter:description" content="Daniel Magallanes fixes broken AI images by putting the real faces from the original photo back after ChatGPT or another AI editor changes them. He also makes AI composites that keep the subjects’ faces unchanged.">
+  <meta name="twitter:image" content="https://danielmagallanes.com/images/share.jpg">
+  <meta name="twitter:image:alt" content="Daniel Magallanes. I can accomplish what GPT is not getting right. Fix broken AI images. Keep the real faces.">
+  <link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="images/examples/example-1-original.jpg" as="image">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://danielmagallanes.com/#daniel",
+        "name": "Daniel Magallanes",
+        "jobTitle": "Professional photographer and Photoshop expert",
+        "description": "Daniel Magallanes is a professional photographer and Photoshop expert with 25+ years of experience. He fixes broken AI images and makes AI composites where the subjects’ faces stay unchanged.",
+        "email": "swstyles@gmail.com",
+        "image": "https://danielmagallanes.com/images/daniel-magallanes.jpg",
+        "url": "https://danielmagallanes.com/",
+        "sameAs": [
+          "https://www.fiverr.com/swstyles",
+          "https://www.fiverr.com/swstyles/use-photoshop-for-photo-retouching-editing-manipulation-recovery-latest-ai"
+        ]
+      },
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://danielmagallanes.com/#service",
+        "name": "Daniel Magallanes",
+        "alternateName": "SW Styles",
+        "url": "https://danielmagallanes.com/",
+        "email": "swstyles@gmail.com",
+        "image": "https://danielmagallanes.com/images/share.jpg",
+        "description": "Daniel Magallanes fixes broken AI images, including photos where ChatGPT or another AI editor changed people’s faces, and creates AI composites where the subjects’ faces stay unchanged.",
+        "founder": { "@id": "https://danielmagallanes.com/#daniel" },
+        "provider": { "@id": "https://danielmagallanes.com/#daniel" },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Photo services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Fix a broken AI image",
+                "description": "Put the real faces from the original photo back into an image edited by ChatGPT or another AI tool, and correct other things the AI edit got wrong.",
+                "provider": { "@id": "https://danielmagallanes.com/#daniel" },
+                "serviceType": "AI photo correction"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Create a composite with AI",
+                "description": "Build a new picture from the photos the client sends, using AI for the composite, while the subjects’ faces stay unchanged.",
+                "provider": { "@id": "https://danielmagallanes.com/#daniel" },
+                "serviceType": "AI photo composite"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Photo restoration",
+                "description": "Repair faded, torn, or damaged photographs. This Photoshop work is secondary to the AI fixes and composites.",
+                "provider": { "@id": "https://danielmagallanes.com/#daniel" }
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Retouching",
+                "description": "Clean up portraits and event photos while keeping skin, light, and likeness natural. This Photoshop work is secondary to the AI fixes and composites.",
+                "provider": { "@id": "https://danielmagallanes.com/#daniel" }
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Add or remove people",
+                "description": "Place someone into a photo, or take someone out, and match the light, grain, and edges. This Photoshop work is secondary to the AI fixes and composites.",
+                "provider": { "@id": "https://danielmagallanes.com/#daniel" }
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Head swaps",
+                "description": "Replace a head with the right one from another frame when a blink, turn, or awkward expression spoiled the shot. This Photoshop work is secondary to the AI fixes and composites.",
+                "provider": { "@id": "https://danielmagallanes.com/#daniel" }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://danielmagallanes.com/#website",
+        "name": "Daniel Magallanes",
+        "url": "https://danielmagallanes.com/",
+        "publisher": { "@id": "https://danielmagallanes.com/#daniel" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://danielmagallanes.com/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What kind of work do you take?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The main work is fixing broken AI images and creating composites with AI where the subjects’ faces stay unchanged. I also take other Photoshop jobs, such as restoration, retouching, adding or removing people, and head swaps."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "The AI changed the faces. Can you put the real ones back?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. That is the main fix. Send the original photo and the AI-edited version. I use the original as the reference for how each person actually looks, and I put those faces back into the AI edit."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if the AI got something else wrong, not only the faces?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Send both photos and say what looks wrong. You do not need the technical name for the problem. I look at the AI edit against the original and against what you asked for."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What do I send for a composite?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Send the source photos of the people, plus a reference photo or a written description of the scene. Say whose faces must stay the same. The finished composite should still show the real people."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will the people still look like themselves?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "That is the point of both services. On a fix, the real faces come from the original photo. On a composite, the subjects’ faces stay unchanged. You review the result before you approve it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does it cost, and how long does it take?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pricing starts at $10 per photo, depending on difficulty. The price can go up depending on how many faces need fixing. Large, high-resolution files of 10 MB or more need more detailed work, so that can be taken into consideration. I confirm the exact price with you before I start. I also confirm the timing with you before I start. The timing depends on the photos and the job, so I do not list a standard turnaround here. You pay after you approve the result."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When do I pay?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "After you review the result and approve it. Direct payment comes first: PayPal is the main option, and Venmo and Cash App are also available."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if I want a change after I see the result?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tell me what still looks wrong before you approve and pay. I confirm how the job will go with you before I start, including anything that needs to be settled up front."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you still do ordinary Photoshop work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Restoration, retouching, adding or removing people, and head swaps are still available. They are secondary to the AI fixes and composites."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I place an order?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use the form on this page, or write to swstyles@gmail.com. The form opens an email with your note filled in. Attach the photos in that email before you send it."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "Review",
+        "@id": "https://danielmagallanes.com/#fiverr-review",
+        "itemReviewed": { "@id": "https://danielmagallanes.com/#service" },
+        "author": {
+          "@type": "Person",
+          "name": "gabybrooks"
+        },
+        "reviewRating": {
+          "@type": "Rating",
+          "ratingValue": "5",
+          "bestRating": "5"
+        },
+        "reviewBody": "I need a picture for my mom and he was able to make it in an hour.",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Fiverr",
+          "url": "https://www.fiverr.com/swstyles"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
 <body>
-	
-	<header class="header text-center">	    
-		<div class="force-overflow">
-			<h1 class="blog-name pt-lg-4 mb-0"><a href="index.html">Daniel Magallanes</a></h1>
-			
-			<nav class="navbar navbar-expand-lg navbar-dark" >
-				
-				<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navigation" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
-					<span class="navbar-toggler-icon"></span>
-				</button>
-				
-				<div id="navigation" class="collapse navbar-collapse flex-column" >
-					<div class="profile-section pt-3 pt-lg-0">
-						<img class="profile-image mb-3 rounded-circle mx-auto" src="assets/images/profile.png" alt="image" >			
-						
-						<div class="bio mb-3">Hi, my name is Daniel Magallanes and I'm a senior software engineer. Welcome to my personal website!</div><!--//bio-->
-						<ul class="social-list list-inline py-2 mx-auto">
-							<li class="list-inline-item"><a href="https://twitter.com/swstylez"><i class="fab fa-twitter fa-fw"></i></a></li>
-							<li class="list-inline-item"><a href="https://www.linkedin.com/in/daniel-magallanes-34811649/"><i class="fab fa-linkedin-in fa-fw"></i></a></li>
-							<li class="list-inline-item"><a href="https://github.com/swstyles"><i class="fab fa-github-alt fa-fw"></i></a></li>
-							<li class="list-inline-item"><a href="https://stackoverflow.com/users/11552290/"><i class="fab fa-stack-overflow fa-fw"></i></a></li>
-							<li class="list-inline-item"><a href="https://codepen.io/swstyles"><i class="fab fa-codepen fa-fw"></i></a></li>
-						</ul><!--//social-list-->
-						<hr> 
-					</div><!--//profile-section-->
-					
-					<ul class="navbar-nav flex-column text-left">
-						<li class="nav-item active">
-							<a class="nav-link" href="index.html"><i class="fas fa-user fa-fw mr-2"></i>About Me<span class="sr-only">(current)</span></a>
-						</li>
-						<li class="nav-item">
-							<a class="nav-link" href="portfolio.html"><i class="fas fa-laptop-code fa-fw mr-2"></i>Portfolio</a>
-						</li>
-						<li class="nav-item">
-							<a class="nav-link" href="services.html"><i class="fas fa-briefcase fa-fw mr-2"></i>Services &amp; Pricing</a>
-						</li>
-						<li class="nav-item">
-							<a class="nav-link" href="resume.html"><i class="fas fa-file-alt fa-fw mr-2"></i>Resume</a>
-						</li>
-						<li class="nav-item">
-							<a class="nav-link" href="blog-home.html"><i class="fas fa-blog fa-fw mr-2"></i>Blog</a>
-						</li>
-						<li class="nav-item">
-							<a class="nav-link" href="contact.html"><i class="fas fa-envelope-open-text fa-fw mr-2"></i>Contact</a>
-						</li>
-						<li class="nav-item dropdown">
-							<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-								<i class="fas fa-cogs fa-fw mr-2"></i>More Pages
-							</a>
-							<div class="dropdown-menu" aria-labelledby="navbarDropdown">
-								<a class="dropdown-item" href="project.html">Project Page</a>
-								<a class="dropdown-item" href="blog-home.html">Blog Home 1</a>
-								<a class="dropdown-item" href="blog-home-alt.html">Blog Home 2</a>
-								<a class="dropdown-item" href="blog-post.html">Blog Post</a>
-							</div>
-						</li>
-					</ul>
-					
-					<div class="my-2">
-						<a class="btn btn-primary" href="contact.html" target="_blank"><i class="fas fa-paper-plane mr-2"></i>Hire Me</a>
-					</div>
-					
-					
-					<div class="dark-mode-toggle text-center w-100">
-						<hr class="mb-4">
-					    <h4 class="toggle-name mb-3 "><i class="fas fa-adjust mr-1"></i>Dark Mode</h4>
-					    
-					    <input class="toggle" id="darkmode" type="checkbox">
-					    <label class="toggle-btn mx-auto mb-0" for="darkmode"></label>
-					     
-					</div><!--//dark-mode-toggle-->
-					
-				</div>
-			</nav>
-		</div><!--//force-overflow-->
-	</header>
-	
-	<div class="main-wrapper">
-		
-		<section class="about-me-section p-3 p-lg-5 theme-bg-light">
-			<div class="container">
-				<div class="profile-teaser media flex-column flex-lg-row">
-					
-					<div class="media-body">
-						<h2 class="name font-weight-bold mb-1">Daniel Magallanes</h2>
-						<div class="tagline mb-3">Senior Software Engineer</div>
-						<div class="bio mb-4">I'm a software engineer specialised in frontend and backend development for complex scalable web apps. I write about software development on <a class="link-on-bg" href="blog-home.html">my blog</a>. Want to know how I may help your project? Check out my project <a class="link-on-bg" href="projects.html">portfolio</a> and <a class="link-on-bg" href="resume.html">online resume</a>.
-						</div><!--//bio-->
-						<div class="mb-4">
-							<a class="btn btn-primary mr-2 mb-3" href="portfolio.html"><i class="fas fa-arrow-alt-circle-right mr-2"></i><span class="d-none d-md-inline">View</span> Portfolio</a>
-							<a class="btn btn-secondary mb-3" href="resume.html"><i class="fas fa-file-alt mr-2"></i><span class="d-none d-md-inline">View</span> Resume</a>
-						</div>
-					</div><!--//media-body-->
-					<img class="profile-image mb-3 mb-lg-0 ml-lg-5 mr-md-0" src="assets/images/profile-lg.jpg" alt="">
-				</div>
-			</div>
-		</section><!--//about-me-section-->
-		
-		<section class="overview-section p-3 p-lg-5">
-			<div class="container">
-				<h2 class="section-title font-weight-bold mb-3">What I do</h2>
-				<div class="section-intro mb-5">I have more than 10 years' experience building software for clients all over the world. Below is a quick overview of my main technical skill sets and technologies I use. Want to find out more about my experience? Check out my <a href="resume.html">online resume</a> and <a href="portfolio.html">project portfolio</a>.</div>
-				<div class="row">
-					<div class="item col-6 col-lg-3">
-						<div class="item-inner">
-							<div class="item-icon"><i class="fab fa-js-square"></i></div>
-							<h3 class="item-title">Vanilla JavaScript</h3>
-							<div class="item-desc">List skills/technologies here. You can change the icon above to any of the 1500+ <a class="theme-link" href="https://fontawesome.com/" target="_blank">FontAwesome 5 free icons</a> available. Aenean commodo ligula eget dolor.</div>
-						</div><!--//item-inner-->
-					</div><!--//item-->
-					<div class="item col-6 col-lg-3">
-						<div class="item-inner">
-							<div class="item-icon"><i class="fab fa-angular mr-2"></i><i class="fab fa-react mr-2"></i><i class="fab fa-vuejs"></i></div>
-							<h3 class="item-title">Angular, React &amp;  Vue</h3>
-							<div class="item-desc">List skills/technologies here. You can change the icon above to any of the 1500+ <a class="theme-link" href="https://fontawesome.com/" target="_blank">FontAwesome 5 free icons</a> available. Aenean commodo ligula eget dolor.  </div>
-						</div><!--//item-inner-->
-					</div><!--//item-->
-					
-					<div class="item col-6 col-lg-3">
-						<div class="item-inner">
-							<div class="item-icon"><i class="fab fa-node-js"></i></div>
-							<h3 class="item-title">Node.js</h3>
-							<div class="item-desc">List skills/technologies here. You can change the icon above to any of the 1500+ <a class="theme-link" href="https://fontawesome.com/" target="_blank">FontAwesome 5 free icons</a> available. Aenean commodo ligula eget dolor.  </div>
-						</div><!--//item-inner-->
-					</div><!--//item-->
-					
-					<div class="item col-6 col-lg-3">
-						<div class="item-inner">
-							<div class="item-icon"><i class="fab fa-python"></i></div>
-							<h3 class="item-title">Python &amp; Django</h3>
-							<div class="item-desc">List skills/technologies here. You can change the icon above to any of the 1500+ <a class="theme-link" href="https://fontawesome.com/" target="_blank">FontAwesome 5 free icons</a> available. Aenean commodo ligula eget dolor.  </div>
-						</div><!--//item-inner-->
-					</div><!--//item-->
-					<div class="item col-6 col-lg-3">
-						<div class="item-inner">
-							<div class="item-icon"><i class="fab fa-php"></i></div>
-							<h3 class="item-title">PHP</h3>
-							<div class="item-desc">List skills/technologies here. You can change the icon above to any of the 1500+ <a class="theme-link" href="https://fontawesome.com/" target="_blank">FontAwesome 5 free icons</a> available. Aenean commodo ligula eget dolor.  </div>
-						</div><!--//item-inner-->
-					</div><!--//item-->
-					<div class="item col-6 col-lg-3">
-						<div class="item-inner">
-							<div class="item-icon"><i class="fab fa-npm mr-2"></i><i class="fab fa-gulp mr-2"></i><i class="fab fa-grunt"></i></div>
-							<h3 class="item-title">npm, Gulp &amp; Grunt</h3>
-							<div class="item-desc">List skills/technologies here. You can change the icon above to any of the 1500+ <a class="theme-link" href="https://fontawesome.com/" target="_blank">FontAwesome 5 free icons</a> available. Aenean commodo ligula eget dolor.  </div>
-						</div><!--//item-inner-->
-					</div><!--//item-->
-					<div class="item col-6 col-lg-3">
-						<div class="item-inner">
-							<div class="item-icon"><i class="fab fa-html5 mr-2"></i><i class="fab fa-css3-alt"></i></div>
-							<h3 class="item-title">HTML &amp; CSS</h3>
-							<div class="item-desc">List skills/technologies here. You can change the icon above to any of the 1500+ <a class="theme-link" href="https://fontawesome.com/" target="_blank">FontAwesome 5 free icons</a> available. Aenean commodo ligula eget dolor.  </div>
-						</div><!--//item-inner-->
-					</div><!--//item-->
-					<div class="item col-6 col-lg-3">
-						<div class="item-inner">
-							<div class="item-icon"><i class="fab fa-sass mr-2"></i><i class="fab fa-less"></i></div>
-							<h3 class="item-title">Sass &amp; LESS</h3>
-							<div class="item-desc">List skills/technologies here. You can change the icon above to any of the 1500+ <a class="theme-link" href="https://fontawesome.com/" target="_blank">FontAwesome 5 free icons</a> available. Aenean commodo ligula eget dolor.  </div>
-						</div><!--//item-inner-->
-					</div><!--//item-->
-				</div><!--//row-->
-				<div class="text-center py-3"><a href="services.html" class="btn btn-primary"><i class="fas fa-arrow-alt-circle-right mr-2"></i>Services &amp; Pricing
-					
-				</a></div>
-				
-			</div><!--//container-->
-		</section>
-		
-		<div class="container"><hr></div>
-		
-		<section class="testimonials-section p-3 p-lg-5">
-			<div class="container">
-				<h2 class="section-title font-weight-bold mb-5">Testimonials</h2>
-				<div class="testimonial-carousel owl-carousel owl-theme">
+  <a class="skip-link" href="#main">Skip to content</a>
 
-					<div class="item">
-						<div class="quote-holder">
-							<blockquote class="quote-content">
-								Simon is a brilliant software engineer! Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque penatibus et magnis.
-							</blockquote>
-							<i class="fas fa-quote-left"></i>
-						</div><!--//quote-holder-->
-						<div class="source-holder">
-							<div class="source-profile">
-								<img src="assets/images/clients/profile-1.png" alt="image"/>
-							</div>
-							<div class="meta">
-								<div class="name">Brandon James</div>
-								<div class="info">Project Manager, Google</div>
-							</div>
-						</div>
-					</div>
-					
-					<div class="item">
-						<div class="quote-holder">
-							<blockquote class="quote-content">
-								Simon is a brilliant software engineer! Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque penatibus et magnis.
-							</blockquote>
-							<i class="fas fa-quote-left"></i>
-						</div><!--//quote-holder-->
-						<div class="source-holder">
-							<div class="source-profile">
-								<img src="assets/images/clients/profile-2.png" alt="image"/>
-							</div>
-							<div class="meta">
-								<div class="name">Kate Sanders</div>
-								<div class="info">Project Manager, Uber</div>
-							</div>
-						</div>
-					</div>
-					
-					<div class="item">
-						<div class="quote-holder">
-							<blockquote class="quote-content">
-								Simon is a brilliant software engineer! Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque penatibus et magnis.
-							</blockquote>
-							<i class="fas fa-quote-left"></i>
-						</div><!--//quote-holder-->
-						<div class="source-holder">
-							<div class="source-profile">
-								<img src="assets/images/clients/profile-3.png" alt="image"/>
-							</div>
-							<div class="meta">
-								<div class="name">James Lee</div>
-								<div class="info">Product Manager, Amazon</div>
-							</div>
-						</div>
-					</div>
-					
-					<div class="item">
-						<div class="quote-holder">
-							<blockquote class="quote-content">
-								Simon is a brilliant software engineer! Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque penatibus et magnis.
-							</blockquote>
-							<i class="fas fa-quote-left"></i>
-						</div><!--//quote-holder-->
-						<div class="source-holder">
-							<div class="source-profile">
-								<img src="assets/images/clients/profile-4.png" alt="image"/>
-							</div>
-							<div class="meta">
-								<div class="name">James Lee</div>
-								<div class="info">Product Manager, Amazon</div>
-							</div>
-						</div>
-					</div>
-					
-					<div class="item">
-						<div class="quote-holder">
-							<blockquote class="quote-content">
-								Simon is a brilliant software engineer! Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque penatibus et magnis.
-							</blockquote>
-							<i class="fas fa-quote-left"></i>
-						</div><!--//quote-holder-->
-						<div class="source-holder">
-							<div class="source-profile">
-								<img src="assets/images/clients/profile-5.png" alt="image"/>
-							</div>
-							<div class="meta">
-								<div class="name">Olivia White</div>
-								<div class="info">Product Manager, Dropbox</div>
-							</div>
-						</div>
-					</div>
-					
-					<div class="item">
-						<div class="quote-holder">
-							<blockquote class="quote-content">
-								Simon is a brilliant software engineer! Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque penatibus et magnis.
-							</blockquote>
-							<i class="fas fa-quote-left"></i>
-						</div><!--//quote-holder-->
-						<div class="source-holder">
-							<div class="source-profile">
-								<img src="assets/images/clients/profile-6.png" alt="image"/>
-							</div>
-							<div class="meta">
-								<div class="name">Samuel Reyes</div>
-								<div class="info">CTO, StartupHub</div>
-							</div>
-						</div>
-					</div>
-					
-				</div><!--//testimonial-carousel-->	
-			</div><!--//container-->
-		</section><!--//testimonials-section-->
-		
-		<div class="container"><hr></div>
-		
-		<section class="featured-section p-3 p-lg-5">
-			<div class="container">
-				<h2 class="section-title font-weight-bold mb-5">Featured Projects</h2>
-				<div class="row">
-					<div class="col-md-6 mb-5">
-						<div class="card project-card">
-							<div class="row no-gutters">
-								<div class="col-lg-4 card-img-holder">
-									<img src="assets/images/project/project-1.jpg" class="card-img" alt="image">
-								</div>
-								<div class="col-lg-8">
-									<div class="card-body">
-										<h5 class="card-title"><a href="project.html" class="theme-link">Project Heading</a></h5>
-										<p class="card-text">Project intro lorem ipsum dolor sit amet, consectetuer adipiscing elit. Cum sociis natoque penatibus et magnis dis parturient montes.</p>
-										<p class="card-text"><small class="text-muted">Client: Google</small></p>
-									</div>
-								</div>
-							</div>
-							<div class="link-mask">
-								<a class="link-mask-link" href="project.html"></a>
-								<div class="link-mask-text">
-									<a class="btn btn-secondary" href="project.html">
-										<i class="fas fa-eye mr-2"></i>View Case Study
-									</a>
-								</div>
-							</div><!--//link-mask-->
-						</div><!--//card-->
-					</div><!--//col-->
-					<div class="col-md-6 mb-5">	
-						<div class="card project-card">
-							<div class="row no-gutters">
-								<div class="col-lg-4 card-img-holder">
-									<img src="assets/images/project/project-2.jpg" class="card-img" alt="image">
-								</div>
-								<div class="col-lg-8">
-									<div class="card-body">
-										<h5 class="card-title"><a href="project.html" class="theme-link">Project Heading</a></h5>
-										<p class="card-text">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. </p>
-										<p class="card-text"><small class="text-muted">Client: Dropbox</small></p>
-									</div>
-								</div>
-							</div>
-							<div class="link-mask">
-								<a class="link-mask-link" href="project.html"></a>
-								<div class="link-mask-text">
-									<a class="btn btn-secondary" href="project.html">
-										<i class="fas fa-eye mr-2"></i>View Case Study
-									</a>
-								</div>
-							</div><!--//link-mask-->
-						</div><!--//card-->
-					</div><!--//col-->
-					<div class="col-md-6 mb-5">
-						<div class="card project-card">
-							<div class="row no-gutters">
-								<div class="col-lg-4 card-img-holder">
-									<img src="assets/images/project/project-3.jpg" class="card-img" alt="image">
-								</div>
-								<div class="col-lg-8">
-									<div class="card-body">
-										<h5 class="card-title"><a href="project.html" class="theme-link">Project Heading</a></h5>
-										<p class="card-text">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. </p>
-										<p class="card-text"><small class="text-muted">Client: Google</small></p>
-									</div>
-								</div>
-							</div>
-							<div class="link-mask">
-								<a class="link-mask-link" href="project.html"></a>
-								<div class="link-mask-text">
-									<a class="btn btn-secondary" href="project.html">
-										<i class="fas fa-eye mr-2"></i>View Case Study
-									</a>
-								</div>
-							</div><!--//link-mask-->
-						</div><!--//card-->
-					</div><!--//col-->
-					<div class="col-md-6 mb-5">
-						<div class="card project-card">
-							<div class="row no-gutters">
-								<div class="col-lg-4 card-img-holder">
-									<img src="assets/images/project/project-4.jpg" class="card-img" alt="image">
-								</div>
-								<div class="col-lg-8">
-									<div class="card-body">
-										<h5 class="card-title"><a href="project.html" class="theme-link">Project Heading</a></h5>
-										<p class="card-text">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. </p>
-										<p class="card-text"><small class="text-muted">Client: Uber</small></p>
-									</div>
-								</div>
-							</div>
-							<div class="link-mask">
-								<a class="link-mask-link" href="project.html"></a>
-								<div class="link-mask-text">
-									<a class="btn btn-secondary" href="project.html">
-										<i class="fas fa-eye mr-2"></i>View Case Study
-									</a>
-								</div>
-							</div><!--//link-mask-->
-						</div><!--//card-->
-					</div><!--//col-->
-				</div><!--//row-->
-				<div class="text-center py-3"><a href="portfolio.html" class="btn btn-primary"><i class="fas fa-arrow-alt-circle-right mr-2"></i>View Portfolio</a></div>
-				
-			</div><!--//container-->
-		</section><!--//featured-section-->
-		
-		<div class="container"><hr></div>
-		
-		<section class="latest-blog-section p-3 p-lg-5">
-			<div class="container">
-				<h2 class="section-title font-weight-bold mb-5">Latest Blog Posts</h2>
-				<div class="row">
-					<div class="col-md-4 mb-5">
-						<div class="card blog-post-card">
-							<img class="card-img-top" src="assets/images/blog/blog-post-thumb-card-1.jpg" alt="image">
-							<div class="card-body">
-								<h5 class="card-title"><a class="theme-link" href="blog-post.html">Top 3 JavaScript Frameworks</a></h5>
-								<p class="card-text">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque penatibus et magnis dis parturient...</p>
-								<p class="mb-0"><a class="more-link" href="blog-post.html">Read more &rarr;</a></p>
-								
-							</div>
-							<div class="card-footer">
-								<small class="text-muted">Published 2 days ago</small>
-							</div>
-						</div><!--//card-->
-					</div><!--//col-->
-					<div class="col-md-4 mb-5">
-						<div class="card blog-post-card">
-							<img class="card-img-top" src="assets/images/blog/blog-post-thumb-card-2.jpg" alt="image">
-							<div class="card-body">
-								<h5 class="card-title"><a class="theme-link" href="blog-post.html">About Remote Working</a></h5>
-								<p class="card-text">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque penatibus et magnis dis parturient...</p>
-								<p class="mb-0"><a class="more-link" href="blog-post.html">Read more &rarr;</a></p>
-							</div>
-							<div class="card-footer">
-								<small class="text-muted">Published a week ago</small>
-								
-							</div>
-						</div><!--//card-->
-					</div><!--//col-->
-					<div class="col-md-4 mb-5">
-						<div class="card blog-post-card">
-							<img class="card-img-top" src="assets/images/blog/blog-post-thumb-card-3.jpg" alt="image">
-							<div class="card-body">
-								<h5 class="card-title"><a class="theme-link" href="blog-post.html">A Guide to Becoming a Full-Stack Developer</a></h5>
-								<p class="card-text">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque penatibus et magnis dis parturient...</p>
-								<p class="mb-0"><a class="more-link" href="blog-post.html">Read more &rarr;</a></p>
-							</div>
-							<div class="card-footer">
-								<small class="text-muted">Published 3 weeks ago</small>
-							</div>
-						</div><!--//card-->
-					</div><!--//col-->
-				</div><!--//row-->
-				<div class="text-center py-3"><a href="blog-home.html" class="btn btn-primary"><i class="fas fa-arrow-alt-circle-right mr-2"></i>View Blog</a></div>
-			</div><!--//container-->
-			
-		</section><!--//latest-blog-section-->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">DM</span>
+        <span class="brand-text">
+          <span class="brand-name">Daniel Magallanes</span>
+          <span class="brand-studio">SW Styles · AI photo work</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-label">Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="#fixes">Fixes</a>
+        <a href="#composites">Composites</a>
+        <a href="#how">How it works</a>
+        <a href="#faq">Questions</a>
+        <a href="#pay">Pay</a>
+        <a class="nav-cta" href="#order">Send photos</a>
+      </nav>
+    </div>
+  </header>
 
-	    <footer class="footer text-center py-4">
-				<small class="copyright">Daniel Magallanes &copy; 
-				<script type="text/javascript">
-					document.write(new Date().getFullYear());
-				  </script></small>
-		</footer>
-		
-	</div><!--//main-wrapper-->
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-copy">
+        <p class="eyebrow">Broken AI images · Composites with the real faces kept</p>
+        <h1 id="hero-title">I can accomplish what GPT is not getting right</h1>
+        <p class="lede">I fix broken AI images, including photos where ChatGPT or another AI editor changed people’s faces. I also create composites with AI where the subjects’ faces stay unchanged and still look like the real people.</p>
+        <p class="service-summary">Daniel Magallanes is a professional photographer and Photoshop expert with 25+ years of experience. This work is for people whose photos were changed by ChatGPT or another AI editor, especially when the faces no longer look like the people in the original photo, and for people who want a new composite that still shows the real faces. He works from the photos the client sends, the client reviews the result, and payment comes after the client approves it.</p>
+        <p class="hero-meta">Daniel Magallanes · Professional photographer and Photoshop expert · 25+ years</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#order">Send your photos</a>
+          <a class="btn btn-ghost" href="#services">See the two services</a>
+        </div>
+      </div>
 
-	<!-- Javascript -->          
-	<script src="assets/plugins/jquery-3.3.1.min.js"></script>
-	<script src="assets/plugins/popper.min.js"></script> 
-	<script src="assets/plugins/bootstrap/js/bootstrap.min.js"></script>
-	<script src="assets/plugins/owlcarousel/owl.carousel.min.js"></script>
-	<script src="assets/js/testimonials.js"></script>
+      <div class="lightbox" aria-labelledby="compare-title">
+        <div class="wrap">
+          <div class="lightbox-head">
+            <h2 id="compare-title">A face fix, in three prints</h2>
+            <p>The original photo, the AI edit with the wrong faces, and the corrected version with the real faces put back. Use the arrows to see each sample.</p>
+          </div>
 
-	<!-- Style Switcher (REMOVE ON YOUR PRODUCTION SITE) -->
-	<script src="assets/js/demo/style-switcher.js"></script>  
-	
-	<!-- Dark Mode -->
-	<script src="assets/plugins/js-cookie.min.js"></script>
-	<script src="assets/js/dark-mode.js"></script>   
-	
+          <div class="face-carousel" id="face-carousel" role="region" aria-roledescription="carousel" aria-label="Sample face-fix examples" tabindex="0">
+            <div class="carousel-bar">
+              <button class="carousel-nav" type="button" data-carousel-prev aria-controls="face-carousel-viewport" aria-label="Previous example">Previous</button>
+              <p class="carousel-status" id="face-carousel-status" aria-live="polite">Example 1 of 3</p>
+              <button class="carousel-nav" type="button" data-carousel-next aria-controls="face-carousel-viewport" aria-label="Next example">Next</button>
+            </div>
+
+            <div class="carousel-viewport" id="face-carousel-viewport">
+              <article class="carousel-slide is-active" data-carousel-slide aria-roledescription="slide" aria-label="Example 1 of 3">
+                <p class="slide-label">Example 1 of 3 · Park portrait</p>
+                <p class="sample-note">Sample illustration. The people shown here are fictional, not a client result.</p>
+                <ol class="contact-sheet">
+                  <li class="print">
+                    <figure>
+                      <!-- EXAMPLE 1 SLOT — Original photo
+                           Temporary sample illustration. To swap in a real example, replace this file:
+                           images/examples/example-1-original.jpg
+                           or change the src below, then update the alt text. Keep this comment. -->
+                      <img
+                        src="images/examples/example-1-original.jpg"
+                        width="426"
+                        height="506"
+                        alt="Sample illustration of an original family photo in a park, before any AI edit. The people are fictional.">
+                      <figcaption>
+                        <span class="print-kicker">01 · Original</span>
+                        <span class="print-title">The photo as it was taken</span>
+                        <span class="print-note">The faces belong to the people in the picture.</span>
+                      </figcaption>
+                    </figure>
+                  </li>
+                  <li class="print print-alert">
+                    <figure>
+                      <!-- EXAMPLE 1 SLOT — AI edit with the wrong faces
+                           Temporary sample illustration. To swap in a real example, replace this file:
+                           images/examples/example-1-ai-edit.jpg
+                           or change the src below, then update the alt text. Keep this comment. -->
+                      <img
+                        src="images/examples/example-1-ai-edit.jpg"
+                        width="420"
+                        height="506"
+                        alt="Sample illustration of an AI edit that changed the park family's faces. The people are fictional.">
+                      <figcaption>
+                        <span class="print-kicker">02 · AI edit</span>
+                        <span class="print-title">Faces changed by the AI</span>
+                        <span class="print-note">The edit looks finished, but people no longer look like themselves.</span>
+                      </figcaption>
+                    </figure>
+                  </li>
+                  <li class="print print-good">
+                    <figure>
+                      <!-- EXAMPLE 1 SLOT — Corrected version
+                           Temporary sample illustration. To swap in a real example, replace this file:
+                           images/examples/example-1-corrected.jpg
+                           or change the src below, then update the alt text. Keep this comment. -->
+                      <img
+                        src="images/examples/example-1-corrected.jpg"
+                        width="426"
+                        height="506"
+                        alt="Sample illustration of the corrected park photo with the original faces restored. The people are fictional.">
+                      <figcaption>
+                        <span class="print-kicker">03 · Corrected</span>
+                        <span class="print-title">Real faces put back</span>
+                        <span class="print-note">The AI edit stays. The people look like themselves again.</span>
+                      </figcaption>
+                    </figure>
+                  </li>
+                </ol>
+              </article>
+
+              <article class="carousel-slide" data-carousel-slide aria-roledescription="slide" aria-label="Example 2 of 3">
+                <p class="slide-label">Example 2 of 3 · Beach portrait</p>
+                <p class="sample-note">Sample illustration. The people shown here are fictional, not a client result.</p>
+                <ol class="contact-sheet">
+                  <li class="print">
+                    <figure>
+                      <!-- EXAMPLE 2 SLOT — Original photo
+                           Temporary sample illustration. To swap in a real example, replace this file:
+                           images/examples/example-2-original.jpg
+                           or change the src below, then update the alt text. Keep this comment. -->
+                      <img
+                        src="images/examples/example-2-original.jpg"
+                        width="864"
+                        height="1152"
+                        alt="Sample illustration of an original beach photo of three people, before any AI edit. The people are fictional.">
+                      <figcaption>
+                        <span class="print-kicker">01 · Original</span>
+                        <span class="print-title">The photo as it was taken</span>
+                        <span class="print-note">The faces belong to the people in the picture.</span>
+                      </figcaption>
+                    </figure>
+                  </li>
+                  <li class="print print-alert">
+                    <figure>
+                      <!-- EXAMPLE 2 SLOT — AI edit with the wrong faces
+                           Temporary sample illustration. To swap in a real example, replace this file:
+                           images/examples/example-2-ai-edit.jpg
+                           or change the src below, then update the alt text. Keep this comment. -->
+                      <img
+                        src="images/examples/example-2-ai-edit.jpg"
+                        width="864"
+                        height="1152"
+                        alt="Sample illustration of an AI edit that changed the faces in the beach photo. The people are fictional.">
+                      <figcaption>
+                        <span class="print-kicker">02 · AI edit</span>
+                        <span class="print-title">Faces changed by the AI</span>
+                        <span class="print-note">The edit looks finished, but people no longer look like themselves.</span>
+                      </figcaption>
+                    </figure>
+                  </li>
+                  <li class="print print-good">
+                    <figure>
+                      <!-- EXAMPLE 2 SLOT — Corrected version
+                           Temporary sample illustration. To swap in a real example, replace this file:
+                           images/examples/example-2-corrected.jpg
+                           or change the src below, then update the alt text. Keep this comment. -->
+                      <img
+                        src="images/examples/example-2-corrected.jpg"
+                        width="864"
+                        height="1152"
+                        alt="Sample illustration of the corrected beach photo with the original faces restored. The people are fictional.">
+                      <figcaption>
+                        <span class="print-kicker">03 · Corrected</span>
+                        <span class="print-title">Real faces put back</span>
+                        <span class="print-note">The AI edit stays. The people look like themselves again.</span>
+                      </figcaption>
+                    </figure>
+                  </li>
+                </ol>
+              </article>
+
+              <article class="carousel-slide" data-carousel-slide aria-roledescription="slide" aria-label="Example 3 of 3">
+                <p class="slide-label">Example 3 of 3 · Cafe portrait</p>
+                <p class="sample-note">Sample illustration. The people shown here are fictional, not a client result.</p>
+                <ol class="contact-sheet">
+                  <li class="print">
+                    <figure>
+                      <!-- EXAMPLE 3 SLOT — Original photo
+                           Temporary sample illustration. To swap in a real example, replace this file:
+                           images/examples/example-3-original.jpg
+                           or change the src below, then update the alt text. Keep this comment. -->
+                      <img
+                        src="images/examples/example-3-original.jpg"
+                        width="864"
+                        height="1152"
+                        alt="Sample illustration of an original photo of a couple outside a cafe, before any AI edit. The people are fictional.">
+                      <figcaption>
+                        <span class="print-kicker">01 · Original</span>
+                        <span class="print-title">The photo as it was taken</span>
+                        <span class="print-note">The faces belong to the people in the picture.</span>
+                      </figcaption>
+                    </figure>
+                  </li>
+                  <li class="print print-alert">
+                    <figure>
+                      <!-- EXAMPLE 3 SLOT — AI edit with the wrong faces
+                           Temporary sample illustration. To swap in a real example, replace this file:
+                           images/examples/example-3-ai-edit.jpg
+                           or change the src below, then update the alt text. Keep this comment. -->
+                      <img
+                        src="images/examples/example-3-ai-edit.jpg"
+                        width="864"
+                        height="1152"
+                        alt="Sample illustration of an AI edit that changed the couple's faces outside the cafe. The people are fictional.">
+                      <figcaption>
+                        <span class="print-kicker">02 · AI edit</span>
+                        <span class="print-title">Faces changed by the AI</span>
+                        <span class="print-note">The edit looks finished, but people no longer look like themselves.</span>
+                      </figcaption>
+                    </figure>
+                  </li>
+                  <li class="print print-good">
+                    <figure>
+                      <!-- EXAMPLE 3 SLOT — Corrected version
+                           Temporary sample illustration. To swap in a real example, replace this file:
+                           images/examples/example-3-corrected.jpg
+                           or change the src below, then update the alt text. Keep this comment. -->
+                      <img
+                        src="images/examples/example-3-corrected.jpg"
+                        width="864"
+                        height="1152"
+                        alt="Sample illustration of the corrected cafe photo with the original faces restored. The people are fictional.">
+                      <figcaption>
+                        <span class="print-kicker">03 · Corrected</span>
+                        <span class="print-title">Real faces put back</span>
+                        <span class="print-note">The AI edit stays. The people look like themselves again.</span>
+                      </figcaption>
+                    </figure>
+                  </li>
+                </ol>
+              </article>
+            </div>
+
+            <div class="carousel-bar carousel-bar-end">
+              <button class="carousel-nav" type="button" data-carousel-prev aria-controls="face-carousel-viewport" aria-label="Previous example">Previous</button>
+              <div class="carousel-dots" role="group" aria-label="Choose an example">
+                <button class="carousel-dot" type="button" data-carousel-goto="0" aria-label="Show example 1 of 3" aria-current="true"></button>
+                <button class="carousel-dot" type="button" data-carousel-goto="1" aria-label="Show example 2 of 3"></button>
+                <button class="carousel-dot" type="button" data-carousel-goto="2" aria-label="Show example 3 of 3"></button>
+              </div>
+              <button class="carousel-nav" type="button" data-carousel-next aria-controls="face-carousel-viewport" aria-label="Next example">Next</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services-main" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <p class="section-index">Main services</p>
+        <h2 id="services-title">Two kinds of work</h2>
+        <p class="section-lead">Most requests fall into one of these two jobs. If you are not sure which one you need, describe the photo and I will tell you before anything starts.</p>
+        <div class="service-pair">
+          <article class="service-card">
+            <p class="card-kicker">01 · Fix</p>
+            <h3>Fix a broken AI image</h3>
+            <p>ChatGPT and other AI editors often change how people look, especially in group shots. I take the AI edit and put the real faces back from the original photo, so everyone looks like themselves again. I also look at the other things an AI edit can get wrong.</p>
+            <a href="#fixes">What to send for a fix</a>
+          </article>
+          <article class="service-card">
+            <p class="card-kicker">02 · Composite</p>
+            <h3>Create a composite with AI</h3>
+            <p>I build a new picture from the photos you send, using AI for the composite. The subjects’ faces stay unchanged, so the people in the finished image still look like the real people.</p>
+            <a href="#composites">What to send for a composite</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section detail" id="fixes" aria-labelledby="fixes-title">
+      <div class="wrap detail-grid">
+        <div>
+          <p class="section-index">Service 01</p>
+          <h2 id="fixes-title">Fixing broken AI images</h2>
+          <p>An AI edit can look finished and still be wrong. The usual problem is a face: the person in the new picture is no longer the person from the original photo. Group shots are especially easy for an AI editor to get wrong, because several faces can change at once.</p>
+          <p>I work from both versions. The original photo shows what each person actually looks like. The AI edit is the picture you want to keep. I put the real faces back, and I check the rest of the edit for other mistakes.</p>
+        </div>
+        <div class="detail-panels">
+          <div class="detail-panel">
+            <h3>Kinds of fixes I take</h3>
+            <ul>
+              <li>Faces changed by ChatGPT or another AI editor, so someone no longer looks like themselves.</li>
+              <li>Group shots where one face, several faces, or every face was altered.</li>
+              <li>An AI edit that kept the scene you wanted, but lost the real people in it.</li>
+              <li>Other things the AI edit got wrong. Tell me what looks off, even if you cannot name the problem in editing terms.</li>
+            </ul>
+          </div>
+          <div class="detail-panel">
+            <h3>What to send</h3>
+            <ul>
+              <li>The original photo, with the real faces.</li>
+              <li>The AI-edited version, even if it looks almost right.</li>
+              <li>A short note saying who needs their face restored, and anything else that looks wrong.</li>
+            </ul>
+            <p class="detail-note">Without the original photo, I do not have the real faces to put back. Send both files.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section detail detail-alt" id="composites" aria-labelledby="composites-title">
+      <div class="wrap detail-grid">
+        <div>
+          <p class="section-index">Service 02</p>
+          <h2 id="composites-title">Composites that keep the real faces</h2>
+          <p>A composite is a new picture made from the photos you already have. I use AI to build the scene, and I keep the subjects’ faces unchanged so each person still looks like themselves.</p>
+          <p>This is for the times an AI tool can invent a scene, but changes the people while it does it. The point of the job is the finished picture with the real faces still in it.</p>
+        </div>
+        <div class="detail-panels">
+          <div class="detail-panel">
+            <h3>Kinds of composite jobs I take</h3>
+            <ul>
+              <li>A new scene built from photos of the people who should appear in it.</li>
+              <li>A composite where AI is used for the picture, and the subjects’ faces are not changed.</li>
+              <li>A request where you already tried an AI tool and the people came back looking like someone else.</li>
+            </ul>
+          </div>
+          <div class="detail-panel">
+            <h3>What to send</h3>
+            <ul>
+              <li>The source photos of the people who should be in the composite.</li>
+              <li>Any reference photo of the scene, if you have one.</li>
+              <li>Or a written description of the scene you want, if you do not have a reference.</li>
+              <li>A note saying whose faces must stay the same.</li>
+            </ul>
+            <p class="detail-note">Clear photos of each person’s face help me keep them looking like themselves.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section how" id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <p class="section-index">Process</p>
+        <h2 id="how-title">How a job goes</h2>
+        <p class="section-lead">You review the result before you pay. I confirm the price and the timing with you before I start. Nothing is charged until you approve the result.</p>
+        <ol class="steps steps-five">
+          <li>
+            <span class="step-num" aria-hidden="true">01</span>
+            <h3>Send the photos</h3>
+            <p>For a fix, send the original photo and the AI edit. For a composite, send the source photos of the people and a reference or description of the scene.</p>
+          </li>
+          <li>
+            <span class="step-num" aria-hidden="true">02</span>
+            <h3>I confirm the job</h3>
+            <p>I look at what you sent and confirm the price and the timing with you before I start. If something needed is missing, I will ask for it.</p>
+          </li>
+          <li>
+            <span class="step-num" aria-hidden="true">03</span>
+            <h3>I do the work</h3>
+            <p>For a fix, I put the real faces back and correct what else the AI got wrong. For a composite, I build the picture and keep the subjects’ faces unchanged.</p>
+          </li>
+          <li>
+            <span class="step-num" aria-hidden="true">04</span>
+            <h3>You review and approve</h3>
+            <p>I send the finished photo for you to check. Tell me if a face still does not look like the person, or if something else needs attention, before you approve it.</p>
+          </li>
+          <li>
+            <span class="step-num" aria-hidden="true">05</span>
+            <h3>Then you pay</h3>
+            <p>Once you approve the result, pay with PayPal, Venmo, or Cash App.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap">
+        <p class="section-index">Questions</p>
+        <h2 id="faq-title">Before you send the photos</h2>
+        <p class="section-lead">These are the questions that usually come up before a job starts. If yours is not here, ask it in the order email.</p>
+        <div class="faq-list">
+          <details>
+            <summary>What kind of work do you take?</summary>
+            <p>The main work is fixing broken AI images and creating composites with AI where the subjects’ faces stay unchanged. I also take other Photoshop jobs, such as restoration, retouching, adding or removing people, and head swaps.</p>
+          </details>
+          <details>
+            <summary>The AI changed the faces. Can you put the real ones back?</summary>
+            <p>Yes. That is the main fix. Send the original photo and the AI-edited version. I use the original as the reference for how each person actually looks, and I put those faces back into the AI edit.</p>
+          </details>
+          <details>
+            <summary>What if the AI got something else wrong, not only the faces?</summary>
+            <p>Send both photos and say what looks wrong. You do not need the technical name for the problem. I look at the AI edit against the original and against what you asked for.</p>
+          </details>
+          <details>
+            <summary>What do I send for a composite?</summary>
+            <p>Send the source photos of the people, plus a reference photo or a written description of the scene. Say whose faces must stay the same. The finished composite should still show the real people.</p>
+          </details>
+          <details>
+            <summary>Will the people still look like themselves?</summary>
+            <p>That is the point of both services. On a fix, the real faces come from the original photo. On a composite, the subjects’ faces stay unchanged. You review the result before you approve it.</p>
+          </details>
+          <details>
+            <summary>How much does it cost, and how long does it take?</summary>
+            <p>Pricing starts at $10 per photo, depending on difficulty. The price can go up depending on how many faces need fixing. Large, high-resolution files of 10 MB or more need more detailed work, so that can be taken into consideration. I confirm the exact price with you before I start. I also confirm the timing with you before I start. The timing depends on the photos and the job, so I do not list a standard turnaround here. You pay after you approve the result.</p>
+          </details>
+          <details>
+            <summary>When do I pay?</summary>
+            <p>After you review the result and approve it. Direct payment comes first: PayPal is the main option, and Venmo and Cash App are also available.</p>
+          </details>
+          <details>
+            <summary>What if I want a change after I see the result?</summary>
+            <p>Tell me what still looks wrong before you approve and pay. I confirm how the job will go with you before I start, including anything that needs to be settled up front.</p>
+          </details>
+          <details>
+            <summary>Do you still do ordinary Photoshop work?</summary>
+            <p>Yes. Restoration, retouching, adding or removing people, and head swaps are still available. They are secondary to the AI fixes and composites.</p>
+          </details>
+          <details>
+            <summary>How do I place an order?</summary>
+            <p>Use the form on this page, or write to <a href="mailto:swstyles@gmail.com">swstyles@gmail.com</a>. The form opens an email with your note filled in. Attach the photos in that email before you send it.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
+      <div class="wrap">
+        <p class="section-index">Fiverr</p>
+        <h2 id="reviews-title">A review from Fiverr</h2>
+        <figure class="review-card">
+          <p class="review-stars" aria-label="5 out of 5 stars">
+            <span aria-hidden="true">★★★★★</span>
+          </p>
+          <blockquote>
+            <p>I need a picture for my mom and he was able to make it in an hour.</p>
+          </blockquote>
+          <figcaption>
+            <span class="review-name">gabybrooks</span>
+            <span class="review-meta">United States · 5-star Fiverr review</span>
+          </figcaption>
+        </figure>
+        <p class="review-link">See this review on <a href="https://www.fiverr.com/swstyles" rel="noopener noreferrer">Fiverr.com/swstyles</a>.</p>
+      </div>
+    </section>
+
+    <section class="section services" id="photoshop" aria-labelledby="photoshop-title">
+      <div class="wrap services-grid">
+        <div class="services-intro">
+          <p class="section-index">Also in the studio</p>
+          <h2 id="photoshop-title">Other Photoshop work</h2>
+          <p>AI fixes and composites come first. I also take on careful Photoshop edits that need a photographer’s eye.</p>
+          <figure class="portrait">
+            <img src="images/daniel-magallanes.jpg" width="720" height="720" alt="Portrait of Daniel Magallanes, professional photographer and Photoshop expert" loading="lazy" decoding="async">
+            <figcaption>Daniel Magallanes · 25+ years behind the camera and in Photoshop</figcaption>
+          </figure>
+        </div>
+        <ul class="service-list">
+          <li>
+            <h3>Photo restoration</h3>
+            <p>Repair faded, torn, or damaged photographs and bring back detail that time has worn away.</p>
+          </li>
+          <li>
+            <h3>Retouching</h3>
+            <p>Clean up portraits and event photos while keeping skin, light, and likeness natural.</p>
+          </li>
+          <li>
+            <h3>Add or remove people</h3>
+            <p>Place someone into a photo, or take someone out, and match the light, grain, and edges so the picture still holds together.</p>
+          </li>
+          <li>
+            <h3>Head swaps</h3>
+            <p>Replace a head with the right one from another frame when a blink, turn, or awkward expression spoiled the shot.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section pay" id="pay" aria-labelledby="pay-title">
+      <div class="wrap">
+        <p class="section-index">Payment</p>
+        <h2 id="pay-title">Pay after you approve</h2>
+        <p class="section-lead">Direct payment comes first. PayPal is the main option. Venmo and Cash App are also available. Pricing starts at $10 per photo, depending on difficulty. The price can go up depending on how many faces need fixing. Large, high-resolution files of 10 MB or more need more detailed work, so that can be taken into consideration. I confirm the exact price with you before I start, and you pay after you approve the result.</p>
+
+        <div class="pay-panel">
+          <a
+            class="btn btn-paypal"
+            href="https://paypal.me/swstyles"
+            rel="noopener noreferrer">
+            Pay with PayPal
+          </a>
+
+          <div class="pay-options">
+            <a class="btn btn-venmo" href="https://venmo.com/swstyles" rel="noopener noreferrer">Venmo · @swstyles</a>
+            <a class="btn btn-cash" href="https://cash.app/$swstylescash" rel="noopener noreferrer">Cash App · $swstylescash</a>
+          </div>
+
+          <p class="fiverr-line">Prefer a marketplace order? <a href="https://www.fiverr.com/swstyles" rel="noopener noreferrer">Fiverr.com/swstyles</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section order" id="order" aria-labelledby="order-title">
+      <div class="wrap order-grid">
+        <div>
+          <p class="section-index">Orders</p>
+          <h2 id="order-title">Send the photos</h2>
+          <p class="section-lead">Use the form to start an email to Daniel. The form cannot attach files by itself, so add the photos in that email before you send it.</p>
+          <ul class="order-notes">
+            <li>For a fix, attach the original photo and the AI-edited version.</li>
+            <li>For a composite, attach the source photos of the people, plus any reference photo of the scene.</li>
+            <li>If you do not have a scene reference, describe the scene in the note.</li>
+            <li>Say whose faces must stay the same, or which faces need to be put back.</li>
+            <li>Orders go to <a href="mailto:swstyles@gmail.com">swstyles@gmail.com</a>.</li>
+          </ul>
+        </div>
+
+        <form class="order-form" id="order-form" action="mailto:swstyles@gmail.com" method="post" enctype="text/plain">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="job">Kind of job</label>
+            <select id="job" name="job" required>
+              <option value="">Choose one</option>
+              <option value="Fix a broken AI image">Fix a broken AI image</option>
+              <option value="Create a composite">Create a composite</option>
+              <option value="Other Photoshop work">Other Photoshop work</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="needs">What you need</label>
+            <textarea id="needs" name="needs" rows="5" required placeholder="Example: ChatGPT changed three faces in a family photo. Please restore the original faces. Or: please make a composite of these two people in the scene I describe, and keep their faces unchanged."></textarea>
+          </div>
+          <p class="attach-note">Attach the photos this job needs. For a fix, that is the original and the AI edit. For a composite, that is the source photos of the people and any scene reference. If your email app opens without them, add the files before you hit send.</p>
+          <button class="btn btn-primary" type="submit">Open email to Daniel</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          <noscript>
+            <p class="attach-note">This form needs JavaScript to fill in the email. You can also write directly to <a href="mailto:swstyles@gmail.com">swstyles@gmail.com</a> and attach the photos for your job.</p>
+          </noscript>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Daniel Magallanes · SW Styles</p>
+      <p><a href="mailto:swstyles@gmail.com">swstyles@gmail.com</a></p>
+      <p class="footer-small">Broken AI images fixed. Composites made with the real faces kept.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
 </body>
-</html> 
-
+</html>
