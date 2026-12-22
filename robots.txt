@@ -25,4 +25,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://danielmagallanes.com/sitemap.xml
+Sitemap: https://swstyles.com/sitemap.xml
